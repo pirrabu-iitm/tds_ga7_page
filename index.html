@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Quarterly Earnings Report</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css">
+    <link rel="stylesheet" href="dist/theme/black.css">
+    <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+          <section>
+              <h2>Q2 2024 Earnings Report</h2>
+              <p>Financial Institution</p>
+              <p>Presented by: Your Name</p>
+              <p>Contact: 23f3004489@ds.study.iitm.ac.in</p>
+          </section>  
+          <section data-markdown>
+              <textarea data-template>
+                  ### Executive Summary
+                  
+                  This quarter, we saw significant growth in **digital banking adoption**.
+                  
+                  - Revenue increased by 15%
+                  - Operating expenses decreased by 5%
+                  - Net income rose to a record high
+                  
+                  We are confident in our strategic initiatives for the next fiscal year.
+              </textarea>
+          </section>
+          <section>
+              <h2>Key Performance Indicators</h2>
+              <ul>
+                  <li class="fragment fade-in">Total Assets: $500B</li>
+                  <li class="fragment fade-in">Return on Equity (ROE): 12%</li>
+                  <li class="fragment fade-in">Customer Growth: +10%</li>
+              </ul>
+          </section>
+          <section>
+              <h2>Risk Analysis Function</h2>
+              <pre><code data-trim data-noescape>
+          def calculate_risk_score(portfolio):
+              """Calculates a simple risk score based on asset volatility."""
+              volatility = sum(asset.volatility for asset in portfolio)
+              return volatility * 0.75 + 0.25
+              </code></pre>
+              <aside class="notes">
+                  This is a simplified example of a function we use for risk assessment. The `data-trim` attribute ensures no extra whitespace is included.
+              </aside>
+          </section>
+          <section>
+            <h2>Capital Asset Pricing Model (CAPM)</h2>
+            <p>The expected return on an asset, considering systematic risk:</p>
+            $$ E(R_i) = R_f + \beta_i (E(R_m) - R_f) $$
+            <p>Where:</p>
+            <p class="fragment fade-up"><b>$E(R_i)$</b> = Expected return on asset</p>
+            <p class="fragment fade-up"><b>$R_f$</b> = Risk-free rate</p>
+            <p class="fragment fade-up"><b>$\beta_i$</b> = Beta of the asset</p>
+            <p class="fragment fade-up"><b>$E(R_m)$</b> = Expected market return</p>
+            <aside class="notes">
+                I'll be discussing how we use CAPM to evaluate new investment opportunities and their risk profiles.
+            </aside>
+        </section>
+        </div>
+    </div>
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+        });
+    </script>
+</body>
+</html>
